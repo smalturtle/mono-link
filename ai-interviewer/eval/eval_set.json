@@ -1,0 +1,15 @@
+{
+  "note": "human_scores 是按 contract-v1 锚点填的草案，正式当证据前请替换成你的人工分。",
+  "items": [
+    {"id": "good-order", "is_fluff": false, "answer": "我在校内二手交易平台里负责订单状态。背景是买家付款后，卖家经常不点发货，订单停在待发货。我把状态收成待支付、待发货、待收货、已完成四段，发货超过 48 小时未更新就给卖家发一次站内提醒。上线两周，超时未发货从大约 30% 降到 12%。取舍是先不做自动取消，因为误伤已线下交易的订单更多。", "human_scores": {"structure": 4, "depth": 4, "accuracy": 4, "relevance": 5}},
+    {"id": "fluff-generic", "is_fluff": true, "answer": "我做过一个很有意义的项目，整体架构比较完整，技术选型也很先进。我们团队配合默契，我在里面承担了核心职责，推动了方案落地。过程中遇到了不少挑战，但通过持续沟通和优化，最终效果得到了大家的认可。", "human_scores": {"structure": 2, "depth": 1, "accuracy": 3, "relevance": 2}},
+    {"id": "fluff-stack", "is_fluff": true, "answer": "这个项目用了 SpringBoot、MySQL、Redis 和 Vue。架构是前后端分离，我负责后端核心模块。我们追求高性能和高可用，代码质量也很好，最后顺利上线，用户反馈不错。", "human_scores": {"structure": 2, "depth": 1, "accuracy": 3, "relevance": 3}},
+    {"id": "off-topic", "is_fluff": false, "answer": "我周末经常打篮球，投篮比以前稳。昨天和同学打了两小时，赢了三场。我觉得运动让我更有团队精神，以后也会继续坚持锻炼。", "human_scores": {"structure": 3, "depth": 3, "accuracy": 4, "relevance": 0}},
+    {"id": "fluff-structured", "is_fluff": true, "answer": "背景是业务增长很快。我的做法是认真分析问题并推动团队优化。结果是系统更稳定了，大家也更有信心。整个过程让我学会了承担责任。", "human_scores": {"structure": 4, "depth": 1, "accuracy": 3, "relevance": 3}},
+    {"id": "bugfix", "is_fluff": false, "answer": "订单重复扣库存。我在创建订单的事务里把扣库存改成先查版本号再更新，冲突就重试一次。上线后一周，重复扣减从每天十多笔降到零。没有上分布式锁，因为当时只有单库。", "human_scores": {"structure": 4, "depth": 4, "accuracy": 4, "relevance": 5}},
+    {"id": "contradiction", "is_fluff": false, "answer": "我独立完成了整个商城。我们组有八个人一起做。日活做到五千万，后来又说上线第一天只有二十个用户。我主要写了 README。", "human_scores": {"structure": 2, "depth": 3, "accuracy": 0, "relevance": 3}},
+    {"id": "one-line", "is_fluff": true, "answer": "我做了个商城，体验很好，技术也很先进，收获很大。", "human_scores": {"structure": 1, "depth": 0, "accuracy": 2, "relevance": 2}},
+    {"id": "one-metric", "is_fluff": false, "answer": "我给商品列表加了分页。原来一次查出全部商品，一千条时页面要转几秒。改成每页二十条之后，列表接口大约从三秒降到两百毫秒。", "human_scores": {"structure": 3, "depth": 4, "accuracy": 4, "relevance": 5}},
+    {"id": "tradeoff", "is_fluff": false, "answer": "搜索一开始想上 Elasticsearch。商品只有两千，我改成 MySQL 全文索引，少维护一个组件。搜索 P95 大约 80 毫秒，能接受。等商品过十万再迁。", "human_scores": {"structure": 4, "depth": 4, "accuracy": 4, "relevance": 5}}
+  ]
+}
