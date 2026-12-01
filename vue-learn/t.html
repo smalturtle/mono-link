@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // 变量
+        var a = 1;
+        // 常量
+        const b = 2;
+        // 对象
+        const obj = {
+            name: "张三",
+            age: 17
+        }
+        a = 2;
+        console.log(a);//此时a的值为2
+        //b = 3;
+        console.log(b);
+
+        //由于对象是引用类型，因此可以修改对象的属性值
+        console.log(obj);
+        obj.name = "lisi";
+        console.log(obj);
+
+        //新增对象的属性
+        obj.birthday = "我叫小能";
+        console.log(obj);
+
+        //数组类型：
+        const arr = [1, 2, 3, 4, 5];
+        console.log(arr);
+
+        //修改数组的值：
+        arr[0] = 6;
+        console.log(arr);
+
+        arr[5] = 7;
+        console.log(arr);
+        
+        //数组里的方法：
+        arr.push(8);
+        console.log(arr[6]);
+        console.log("push一个8之后："+arr)
+        arr.shift();
+        console.log("删除头部之后"+arr);
+
+        
+
+        
+    </script>
+</body>
+</html>
