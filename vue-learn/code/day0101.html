@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let name = 'zhangsan';
+
+        let msg = `这就是一个字符串
+        --这是一个
+        `;
+
+        let str = `head>
+            <body>
+                <script>
+        let name = 'zhangsan';
+            `;
+
+        // console.log(msg);
+        // console.log(str);
+
+        let name = 'zhangsan';
+
+        let age = 9;
+
+        let str1 = `我的名字是${name}，今年${age}岁了`;
+        console.log(str1);
+        
+
+        //对象的取值
+
+        const obj = {
+            name : '张三',
+            age : 19
+        }
+
+        console.log(obj);
+        //点取值
+        console.log(obj.name);
+
+        //方括号取值
+        console.log(obj['age']);
+        console.log(obj.age);
+        console.log(obj['name']);
+
+        //中间变量误导
+
+        let x = 'age';
+        console.log('***************');
+        console.log(obj[x]);
+        //.x这种方式是不对的,因为x是变量
+        //这里不行，是因为 obj.x 查找的是对象中名为 x 的属性，而不是变量 x 的值
+        /**
+         * 
+         * 动态取值时应使用方括号：obj[x]。只有当属性名固定为 x 时，才使用点号：
+         * 
+         * **/
+        console.log(obj.x);
+
+
+        console.log(obj.name);
+        console.log(obj.age);
+
+
+        //JavaScript 是动态类型语言，变量和属性名没有编译时固定类型，但对象是否存在某个属性，
+        // 仍然是在运行时查找的，所以才会在以下部分没有特意声明变量的类型
+        //简写：
+        const obj2 ={
+            a : 'hehe',
+            b : 10
+        }
+        console.log(obj2);
+        console.log(obj2.a);
+        console.log(obj2.b);
+
+        let a = 'haha';
+        let b = 90;
+        //当属性名和属性值的名字⼀样时, 并且配合变量时，可以简写,可以简写为：
+        const obj3 = {
+            a,
+            b
+        }
+        console.log(obj3);
+
+        //方法的简写，这个就相当于是一个匿名函数
+        const obj4 ={
+            fn : function(){
+
+            }
+        }
+        //可以简写为：
+        const obj5 = {
+            fn(){
+
+            }
+        }
+
+        let fn = function(){
+
+        }
+        const obj6 = {
+            fn
+        }
+
+    </script>
+</body>
+</html>
