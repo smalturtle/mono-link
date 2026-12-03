@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+
+        // let a = 1;
+
+        // const arr = [1,2,3];
+
+        // console.log(arr)
+        //解构赋值
+
+        const arr = [1,2,3]
+
+        //对，JavaScript 的分号不是强制的，末尾换行通常会被 JS 引擎的「自动分号插入（ASI）」机制补上。
+        //以前的写法：
+        let a = arr[0]
+        let b = arr[1];
+        let c = arr[2];
+        console.log('a:'+a);
+        console.log('b:'+b);
+        console.log('c:'+c);
+        
+
+        //现在的写法：
+        let [d,e,f] = arr
+        
+
+        console.log('d:'+d);
+        console.log('e:'+e);
+        console.log('f:'+f);
+
+
+        let [,g,h] = arr
+
+        console.log('g:'+g);
+        console.log('h:'+h);
+
+        let [i,...j] = arr
+        console.log('i:'+i);
+        console.log('j:'+j);
+
+        //对象结构：
+        const obj = {
+            name : 'zhangsan',
+            age : 17,
+            addr : 'tokyo'
+        }
+        //以前的写法：
+        const name = obj.name;
+        const age = obj.age;
+        const addr = obj.addr;
+        console.log(name);
+        console.log(age);
+        //现在的写法：
+        const {m,n,p} = obj;
+        console.log('m:'+m)
+        console.log('n:'+n)
+        console.log('p:'+p);
+
+    </script>
+</body>
+</html>
