@@ -59,10 +59,51 @@
         console.log(name);
         console.log(age);
         //现在的写法：
+        //这样的打印是有问题的都是undifine，因为对象的解构：主要就是方便、简洁，也是把对象中的指定属性直接提取成变量。
         const {m,n,p} = obj;
-        console.log('m:'+m)
-        console.log('n:'+n)
-        console.log('p:'+p);
+        // console.log('m:'+m)
+        // console.log('n:'+n)
+        // console.log('p:'+p);
+        //下面这一种就可以：
+          const obj2 = {
+            name1 : 'zhangsan1',
+            age1 : 171,
+            addr1 : 'tokyo1'
+        }
+        // const {name1,age1,addr1} = obj2;
+        // console.log('name1:'+name1);
+        // console.log('age1:'+age1);
+        // console.log('addr1:'+addr1);
+        //把 obj 的 age, address 属性值赋值给 age, address
+        const {age1,addr1} = obj2;
+        // console.log('name1:'+name1);
+        console.log('age1:'+age1);
+        console.log('addr1:'+addr1);
+        //把 obj 的 name 属性值赋值给变量 name, 剩余的全部给到变量 rest
+        const {name1,...rest1}= obj2
+        console.log('name1:'+name1);
+        console.log('rest1:'+rest1.age1+rest1.addr1);
+        console.log('rest1:'+JSON.stringify(rest1))
+        //练习：
+        const arr1 = [2,[3, 4],5]
+        // 1、把 arr 中的3, 4赋值给变量 w和y
+        const [,[w,y],] = arr1
+        console.log(w+' ' +y)
+
+        const obj3 = {
+        data: {
+            code: 10000,
+            message: '频道列表获取成功',
+            result: ['HTML', 'CSS', 'JavaScript', 'Vue', 'SprintBoot']
+        },
+            status: 200,
+            statusText: 'Ok'
+        }
+        // 2、把 obj 中的 code, message, result 的值取出来赋值给变量 code, messag,result
+        const {data:{code,message,result}} = obj3;
+        console.log(code)
+        console.log(message)
+        console.log(result)
 
     </script>
 </body>
