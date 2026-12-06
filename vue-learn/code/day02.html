@@ -104,6 +104,103 @@
         console.log(code)
         console.log(message)
         console.log(result)
+        
+        const nums = [10, 20, 30, 40]
+        
+        // 将 20、40 分别赋给 first、last
+        const [,first,,last] = nums;
+        console.log('first:'+first)
+        console.log('last:'+last)
+
+        const data = ['用户', [101, '张三', ['北京', '上海']], true]
+        
+        // 将：
+        // '张三' 赋给 name
+        // '上海' 赋给 city
+        // true 赋给 online
+        const [,[,name2,[,city]],online] = data;
+        console.log('name:'+name2)
+        console.log('city:'+city)
+        console.log('online:'+online)
+
+        const user = {
+          id: 7,
+          username: 'Tom',
+          password: '123456',
+          role: 'admin'
+        }
+        
+        // 将 username 重命名为 name
+        // 将 role 重命名为 identity
+        const {username:name3,role:identity} = user       
+        console.log(name3)
+        console.log(identity)
+        
+        const product = {
+          id: 100,
+          title: '手机',
+          price: 2999,
+          stock: 50
+        }
+        
+        // 将 title 和 price 分别取出
+        // 将剩余属性收集到 rest
+        // 最终 rest 应为：{ id: 100, stock: 50 }        
+        // 
+        // const {title,price,...rest} = product
+        // console.log(title)
+        // console.log(price)
+        // console.log(rest)
+
+        const response = {
+          status: 200,
+          data: {
+            pagination: {
+              page: 2,
+              pageSize: 10
+            },
+            list: [
+              { name4: '苹果', price4: 5 },
+              { name4: '香蕉', price4: 4 }
+            ]
+          }
+        }
+        
+        // 将 page、pageSize 取出
+        // 将第二个水果的 name 和 price 取出
+        // 给变量起名为 firstPageName 和 secondPrice        
+        // 
+
+
+
+        //对象也可以一一对应
+        const {data:{pagination:{page,pageSize},list:[,{name4,price4}]}} = response
+
+        console.log(page)
+        console.log(pageSize)
+        console.log(name4)
+        console.log(price4)
+
+
+        
+        const api = {
+          code: 200,
+          message: '成功',
+          data: {
+            header: {
+              title: '课程列表'
+            },
+            courses: [
+              { title: 'HTML', teacher: '王老师', active: true },
+              { title: 'Vue', teacher: '李老师', active: false }
+            ]
+          }
+        }
+        
+        // 将 title 重命名为 courseTitle
+        // 将 HTML 课程的 teacher 和 active取出
+        // 将 Vue 课程的 title 和 active取出
+        // 将剩余的课程属性收集到 rest
 
     </script>
 </body>
