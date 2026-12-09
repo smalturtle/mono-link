@@ -171,8 +171,6 @@
         // 给变量起名为 firstPageName 和 secondPrice        
         // 
 
-
-
         //对象也可以一一对应
         const {data:{pagination:{page,pageSize},list:[,{name4,price4}]}} = response
 
@@ -201,6 +199,66 @@
         // 将 HTML 课程的 teacher 和 active取出
         // 将 Vue 课程的 title 和 active取出
         // 将剩余的课程属性收集到 rest
+
+        const {data:{header:{title:courseTitle},courses:[{teacher,active,...resetH},{title,active:active2,...resetT}]}}= api;
+
+
+        console.log(courseTitle) // 课程列表
+        console.log(teacher)     // 王老师
+        console.log(active)  // true
+        console.log(title)    // Vue
+        console.log(active2)   // false
+        console.log(resetH)   // false
+
+        console.log(resetT)   // false
+
+
+        //非箭头函数：
+        function fun(){
+
+        }
+
+        const fn2 = function(){
+
+        }
+
+        //箭头函数
+        const fn = () =>{
+            return 0;
+        }
+
+        const fn3 = (x,y) =>{
+            return x+y;
+        }
+        //参数只有一个，可以省略小括号
+        const fn4 = x =>{
+
+        }
+
+        //逻辑只有一句话，可以省略大括号,省略大括号之后函数自带返回值/return
+        //比如以下返回的就直接是x
+        const fn5 = (x) => x
+
+        //当函数题需要返回一个对象，需要用（）括起来
+        const fn6 = ()=> ({
+            name :'zhangsan',
+            age : 19
+        })
+        //等同于：
+        const fn7 = ()=> {
+            return {
+                name :'zhangsan',
+                age : 19    
+            }
+        }
+
+        //应用：可以用于普通函数的声明，也能用于回调函数传参
+        setTimeout(()=>{
+
+        },2000)
+
+
+
 
     </script>
 </body>
